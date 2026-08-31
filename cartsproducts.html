@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/all.css" />
+</head>
+<body>
+    <nav class="site-nav">
+        <a class="site-logo" href="index.html">
+            <img src="img/robot/loggo.png" alt="Logo">
+        </a>
+        <div class="nav-actions" id="userNav">
+            <span id="usernameDisplay"></span>
+            <div class="nav-dropdown">
+                <a class="cart-link" href="#" role="button" id="cartDropdown">
+                    <i class="fas fa-shopping-cart"></i> <span id="cartCount">0</span>
+                </a>
+                <div id="cartDropdownMenu" class="dropdown-menu cart-dropdown">
+                    <div id="cartDropdownItems"></div>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="cartsproducts.html">View All Products</a>
+                </div>
+            </div>
+            <button onclick="logout()" class="btn btn-outline-danger">Logout</button>
+        </div>
+    </nav>
+    <div class="container mt-5">
+        <div class="row" id="cart-items">
+        </div>
+    </div>
+    <div class="container mt-4 total-price-wrap">
+        <h3 class="text-center total-price-label">Total Price: $<span id="totalPrice">0</span></h3>
+    </div>
+    <hr>
+    <div class="container mt-5">
+        <h3 class="text-center favorite-title">Favorite Items</h3>
+        <div id="favorite-items" class="favorite-items-container">
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+    <script src="js/user.js"></script>
+    <script src="js/cart.js"></script>
+</body>
+</html>
